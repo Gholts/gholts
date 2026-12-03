@@ -8,7 +8,7 @@
         </a>
     </kbd>
     <kbd>
-        <a href="https://x.com/GhostMxv/">
+        <a href="https://x.com/_hugolee/">
             <img
                 src="https://img.shields.io/badge/X/Twitter-black"
                 alt="Twitter"
